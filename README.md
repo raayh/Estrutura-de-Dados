@@ -1,1 +1,0 @@
-# Estrutura de Dados - Faculdade\n\nEste repositório contém as atividades da disciplina de Estrutura de Dados.\n\n## Estrutura de Branches\n- `main`: Apenas este arquivo README.\n- `atv1`: Exercícios 14 a 19 (Atividade 1).
